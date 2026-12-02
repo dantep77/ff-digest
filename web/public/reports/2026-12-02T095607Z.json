@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-02T095607Z",
+  "sent_at": "2026-12-02T09:56:07.322955+00:00",
+  "subject": "Your FF Digest",
+  "scoring": "PPR",
+  "resend_id": "01a2362e-cfe3-7d17-88b5-fb58b3789d46",
+  "movers": [],
+  "injuries": [
+    {
+      "type": "injury",
+      "player_name": "Bucky Irving",
+      "position": "",
+      "detail": "Status changed: OUT -> Questionable"
+    },
+    {
+      "type": "injury",
+      "player_name": "Tee Higgins",
+      "position": "",
+      "detail": "New injury status: OUT (Concussion)"
+    },
+    {
+      "type": "injury",
+      "player_name": "Chris Olave",
+      "position": "",
+      "detail": "New injury status: Questionable (Back)"
+    },
+    {
+      "type": "injury",
+      "player_name": "Omarion Hampton",
+      "position": "",
+      "detail": "New injury status: OUT (Ankle)"
+    }
+  ],
+  "disagreements": [
+    {
+      "type": "disagreement",
+      "player_name": "Dak Prescott",
+      "position": "QB",
+      "detail": "High expert disagreement: rank 6-20 (std 3.1) -- highest: Mike Harmon (#5), lowest: Nathan Jahnke (#21)"
+    }
+  ],
+  "news": [
+    {
+      "item_id": 623943,
+      "player_id": 24344,
+      "title": "Jaydon Blue waived by Eagles ",
+      "link": "https://www.fantasypros.com/nfl/news/623943/jaydon-blue-waived-by-eagles.php",
+      "category": "Commentary, News",
+      "impact": "Blue could return to the Eagles practice squad. ",
+      "created": "2026-12-01 22:33:40",
+      "first_seen_pulled_at": "2026-12-02T09:56:03.182730+00:00"
+    },
+    {
+      "item_id": 623942,
+      "player_id": 11252,
+      "title": "Bobby Wagner visiting Lions ",
+      "link": "https://www.fantasypros.com/nfl/news/623942/bobby-wagner-visiting-lions.php",
+      "category": "Commentary, News",
+      "impact": "Wagner has not been played for a team so far this season. He could add veteran experience to the linebacker room for Detroit. ",
+      "created": "2026-12-01 22:33:00",
+      "first_seen_pulled_at": "2026-12-02T09:56:03.182730+00:00"
+    },
+    {
+      "item_id": 623941,
+      "player_id": 18244,
+      "title": "Deebo Samuel Sr. (shoulder) day-to-day, could play in Week 13",
+      "link": "https://www.fantasypros.com/nfl/news/623941/deebo-samuel-sr-shoulder-day-to-day-could-play-week-13.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Samuel will need to be monitored in practice throughout the week. ",
+      "created": "2026-12-01 22:31:10",
+      "first_seen_pulled_at": "2026-12-02T09:56:03.182730+00:00"
+    },
+    {
+      "item_id": 623940,
+      "player_id": 19797,
+      "title": "Brock Purdy (ankle) could practice Wednesday ",
+      "link": "https://www.fantasypros.com/nfl/news/623940/brock-purdy-ankle-could-practice-wednesday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Shanahan added that \"we're going to be cautious and make sure he's healthy.\" Purdy will need to continue to be monitored in practice the rest of the week. ",
+      "created": "2026-12-01 22:28:01",
+      "first_seen_pulled_at": "2026-12-02T09:56:03.182730+00:00"
+    },
+    {
+      "item_id": 623939,
+      "player_id": 18225,
+      "title": "Drew Lock (elbow) placed on IR",
+      "link": "https://www.fantasypros.com/nfl/news/623939/drew-lock-elbow-placed-on-ir.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Lock has been battling with elbow tendinitis since Week 6 that has landed him on the injury report. Jalen Milroe will backup Sam Darnold. ",
+      "created": "2026-12-01 22:23:08",
+      "first_seen_pulled_at": "2026-12-02T09:56:03.182730+00:00"
+    }
+  ],
+  "narrative": "The injury wire did most of the talking this week. Tee Higgins is OUT with a concussion and Omarion Hampton is OUT with an ankle, so both lineup spots need a plan B. Bucky Irving upgraded from OUT to Questionable, which is the kind of trend you want to see, while Chris Olave lands on the Questionable list with a back issue. Elsewhere, the experts can't agree on Dak Prescott \u2014 Mike Harmon has him at QB5, Nathan Jahnke has him at QB21, and the rest are scattered across a 6-to-20 range. That's a start-or-sit coin flip you'll have to call yourself."
+}
