@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-04T201146Z",
+  "sent_at": "2026-12-04T20:11:46.302141+00:00",
+  "subject": "Your FF Digest",
+  "scoring": "PPR",
+  "resend_id": "01a242af-2cb1-7ef9-a66f-65cadf950a7b",
+  "movers": [],
+  "injuries": [],
+  "disagreements": [
+    {
+      "type": "disagreement",
+      "player_name": "Dak Prescott",
+      "position": "QB",
+      "detail": "High expert disagreement: rank 6-20 (std 3.06) -- highest: Mike Harmon (#5), lowest: Nathan Jahnke (#21)"
+    }
+  ],
+  "news": [
+    {
+      "item_id": 624433,
+      "player_id": 23179,
+      "title": "Jalen McMillan (knee) listed questionable for Week 13",
+      "link": "https://www.fantasypros.com/nfl/news/624433/jalen-mcmillan-knee-listed-questionable-week-13.php",
+      "category": "Commentary, News, Injury",
+      "impact": "McMillan will need to be monitored closer to kickoff on Sunday. ",
+      "created": "2026-12-04 20:02:23",
+      "first_seen_pulled_at": "2026-12-04T20:11:43.128215+00:00"
+    },
+    {
+      "item_id": 624432,
+      "player_id": 16489,
+      "title": "Mack Hollins (ankle) off injury report for Week 13",
+      "link": "https://www.fantasypros.com/nfl/news/624432/mack-hollins-ankle-off-injury-report-week-13.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Hollins will be good to go for the Patriots. He will be a WR3/WR4 for fantasy managers. ",
+      "created": "2026-12-04 20:01:28",
+      "first_seen_pulled_at": "2026-12-04T20:11:43.128215+00:00"
+    },
+    {
+      "item_id": 624431,
+      "player_id": 22958,
+      "title": "James Cook III (illness) off injury report for Week 13",
+      "link": "https://www.fantasypros.com/nfl/news/624431/james-cook-iii-illness-off-injury-report-week-13.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Cook will remain an RB1 play for fantasy managers. ",
+      "created": "2026-12-04 20:00:27",
+      "first_seen_pulled_at": "2026-12-04T20:11:43.128215+00:00"
+    },
+    {
+      "item_id": 624430,
+      "player_id": 18244,
+      "title": "Deebo Samuel Sr. (shoulder) not seen at practice Friday ",
+      "link": "https://www.fantasypros.com/nfl/news/624430/deebo-samuel-sr-shoulder-not-seen-practice-friday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Samuel is trending towards being ruled out for Sunday's game against the Giants. He will need to be monitored on the official injury report. ",
+      "created": "2026-12-04 19:59:24",
+      "first_seen_pulled_at": "2026-12-04T20:11:43.128215+00:00"
+    },
+    {
+      "item_id": 624429,
+      "player_id": 12119,
+      "title": "Mike Evans (Achilles) practices Friday ",
+      "link": "https://www.fantasypros.com/nfl/news/624429/mike-evans-achilles-practices-friday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Evans appears on track to be good to go for Sunday's game against the Giants. He will need to be monitored on the official injury report. ",
+      "created": "2026-12-04 19:56:04",
+      "first_seen_pulled_at": "2026-12-04T20:11:43.128215+00:00"
+    }
+  ],
+  "narrative": "Quiet week on the movement front \u2014 just one name really splitting the room. Dak Prescott is the lone flashpoint, with experts spreading him anywhere from QB6 to QB20 (a 3.06 standard deviation, which is a lot of daylight). Mike Harmon is highest on him at #5, while Nathan Jahnke wants no part of it at #21. That's the kind of gap where you stop reading consensus and start picking a side."
+}
