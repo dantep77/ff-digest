@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-08T225501Z",
+  "sent_at": "2026-12-08T22:55:01.432245+00:00",
+  "subject": "Your FF Digest",
+  "scoring": "PPR",
+  "resend_id": "01a257de-1320-7668-9fd0-1ab0122e1394",
+  "movers": [],
+  "injuries": [
+    {
+      "type": "injury",
+      "player_name": "Amon-Ra St. Brown",
+      "position": "",
+      "detail": "New injury status: Questionable (Ankle)"
+    },
+    {
+      "type": "injury",
+      "player_name": "Matthew Golden",
+      "position": "",
+      "detail": "Status changed: OUT -> Questionable"
+    },
+    {
+      "type": "injury",
+      "player_name": "Parker Washington",
+      "position": "",
+      "detail": "New injury status: OUT (hip)"
+    },
+    {
+      "type": "injury",
+      "player_name": "Mike Evans",
+      "position": "",
+      "detail": "Status changed: IR -> OUT"
+    },
+    {
+      "type": "injury",
+      "player_name": "Rome Odunze",
+      "position": "",
+      "detail": "New injury status: OUT (Foot)"
+    },
+    {
+      "type": "injury",
+      "player_name": "Omarion Hampton",
+      "position": "",
+      "detail": "Status changed: OUT -> Questionable"
+    }
+  ],
+  "disagreements": [
+    {
+      "type": "disagreement",
+      "player_name": "Dak Prescott",
+      "position": "QB",
+      "detail": "High expert disagreement: rank 6-20 (std 3.06) -- highest: Mike Harmon (#5), lowest: Nathan Jahnke (#21)"
+    }
+  ],
+  "news": [
+    {
+      "item_id": 625221,
+      "player_id": 22813,
+      "title": "Elijah Mitchell works out for Seahawks ",
+      "link": "https://www.fantasypros.com/nfl/news/625221/elijah-mitchell-works-out-seahawks.php",
+      "category": "Commentary, News",
+      "impact": "Seattle looks to add depth to its backfield after losing Jadarian Price for the season. ",
+      "created": "2026-12-08 22:28:33",
+      "first_seen_pulled_at": "2026-12-08T22:54:56.748043+00:00"
+    },
+    {
+      "item_id": 625220,
+      "player_id": 28516,
+      "title": "Jay'Viar Suggs released by Saints",
+      "link": "https://www.fantasypros.com/nfl/news/625220/jayviar-suggs-released-by-saints.php",
+      "category": "Commentary, News",
+      "impact": "Suggs will figure to seek another opportunity. ",
+      "created": "2026-12-08 22:26:52",
+      "first_seen_pulled_at": "2026-12-08T22:54:56.748043+00:00"
+    },
+    {
+      "item_id": 625219,
+      "player_id": 25490,
+      "title": "Colby Sorsdal released by Saints ",
+      "link": "https://www.fantasypros.com/nfl/news/625219/colby-sorsdal-released-by-saints.php",
+      "category": "Commentary, News",
+      "impact": "Sorsdal will figure to seek another opportunity. ",
+      "created": "2026-12-08 22:26:09",
+      "first_seen_pulled_at": "2026-12-08T22:54:56.748043+00:00"
+    },
+    {
+      "item_id": 625218,
+      "player_id": 28172,
+      "title": "Matt Lauter released by Saints",
+      "link": "https://www.fantasypros.com/nfl/news/625218/matt-lauter-released-by-saints.php",
+      "category": "Commentary, News",
+      "impact": "Lauter will figure to seek another opportunity. ",
+      "created": "2026-12-08 22:25:29",
+      "first_seen_pulled_at": "2026-12-08T22:54:56.748043+00:00"
+    },
+    {
+      "item_id": 625217,
+      "player_id": 26326,
+      "title": "Malik Mustapha placed on IR",
+      "link": "https://www.fantasypros.com/nfl/news/625217/malik-mustapha-placed-on-ir.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Mustapha will miss at least the next four weeks for San Francisco. ",
+      "created": "2026-12-08 22:24:16",
+      "first_seen_pulled_at": "2026-12-08T22:54:56.748043+00:00"
+    }
+  ],
+  "narrative": "Injury news dominates the wire this week, and not the fun kind. Amon-Ra St. Brown pops up as Questionable with an ankle, while Rome Odunze (foot) and Parker Washington (hip) are both flat-out OUT \u2014 bad news if you were banking on either. There's a sliver of good news too: Matthew Golden and Omarion Hampton have each upgraded from OUT to Questionable, and Mike Evans moves off IR to OUT, which at least puts him back on the radar. Elsewhere, the experts can't agree on Dak Prescott at all \u2014 he's ranked anywhere from #5 (Mike Harmon) to #21 (Nathan Jahnke), a 6-to-20 spread with a 3.06 standard deviation. Translation: if you're starting Dak, you're on your own."
+}
