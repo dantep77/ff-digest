@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-12T045555Z",
+  "sent_at": "2026-12-12T04:55:55.115883+00:00",
+  "subject": "Your FF Digest",
+  "scoring": "PPR",
+  "resend_id": "01a2689b-8fc6-77db-8ce1-46717a0bf762",
+  "movers": [],
+  "injuries": [],
+  "disagreements": [
+    {
+      "type": "disagreement",
+      "player_name": "Dak Prescott",
+      "position": "QB",
+      "detail": "High expert disagreement: rank 6-20 (std 3.1) -- highest: Mike Harmon (#5), lowest: Nathan Jahnke (#21)"
+    }
+  ],
+  "news": [
+    {
+      "item_id": 625969,
+      "player_id": 24561,
+      "title": "Drew Ogletree (knee) listed questionable for Week 14",
+      "link": "https://www.fantasypros.com/nfl/news/625969/drew-ogletree-knee-listed-questionable-week-14.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Ogletree downgraded to a limited practice on Thursday and a missed practice on Friday following a full practice on Wednesday. ",
+      "created": "2026-12-12 04:53:58",
+      "first_seen_pulled_at": "2026-12-12T04:55:51.477284+00:00"
+    },
+    {
+      "item_id": 625968,
+      "player_id": 23079,
+      "title": "Seth McGowan (hamstring) listed questionable for Week 14",
+      "link": "https://www.fantasypros.com/nfl/news/625968/seth-mcgowan-hamstring-listed-questionable-week-14.php",
+      "category": "Commentary, News, Injury",
+      "impact": "McGowan is trending in the wrong direction after missing practice on Thursday and Friday.  ",
+      "created": "2026-12-12 04:52:45",
+      "first_seen_pulled_at": "2026-12-12T04:55:51.477284+00:00"
+    },
+    {
+      "item_id": 625967,
+      "player_id": 24547,
+      "title": "Micheal Clemons (toe) listed questionable for Week 14",
+      "link": "https://www.fantasypros.com/nfl/news/625967/micheal-clemons-toe-listed-questionable-week-14.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Clemons was a full participant in practice all week. He will have a chance to be activated from injured reserve. ",
+      "created": "2026-12-12 04:51:35",
+      "first_seen_pulled_at": "2026-12-12T04:55:51.477284+00:00"
+    },
+    {
+      "item_id": 625966,
+      "player_id": 19364,
+      "title": "Amik Robertson (ankle) off injury report for Week 14",
+      "link": "https://www.fantasypros.com/nfl/news/625966/amik-robertson-ankle-off-injury-report-week-14.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Robertson is officially set to return in the secondary for the Commanders. ",
+      "created": "2026-12-12 04:49:46",
+      "first_seen_pulled_at": "2026-12-12T04:55:51.477284+00:00"
+    },
+    {
+      "item_id": 625965,
+      "player_id": 16205,
+      "title": "Lucas Patrick (back) off injury report for Week 14",
+      "link": "https://www.fantasypros.com/nfl/news/625965/lucas-patrick-back-off-injury-report-week-14.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Patrick closed the week with full practices on Thursday and Friday. ",
+      "created": "2026-12-12 04:48:50",
+      "first_seen_pulled_at": "2026-12-12T04:55:51.477284+00:00"
+    }
+  ],
+  "narrative": "Quiet week on the movement front, but the experts are having a full-blown argument about Dak Prescott. The spread on him runs from QB6 all the way down to QB20 \u2014 a standard deviation of 3.1, which is a lot of daylight for one quarterback. Mike Harmon is the believer, slotting him at #5, while Nathan Jahnke wants nothing to do with it at #21. There's no consensus to lean on here, so this one's on you: pick a side and live with it."
+}
