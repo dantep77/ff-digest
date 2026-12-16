@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-16T052825Z",
+  "sent_at": "2026-12-16T05:28:25.187092+00:00",
+  "subject": "Your FF Digest",
+  "scoring": "PPR",
+  "resend_id": "01a27d52-c133-77da-80f7-6ac668ccfa52",
+  "movers": [],
+  "injuries": [
+    {
+      "type": "injury",
+      "player_name": "Christian McCaffrey",
+      "position": "",
+      "detail": "New injury status: Questionable (Back)"
+    },
+    {
+      "type": "injury",
+      "player_name": "Tee Higgins",
+      "position": "",
+      "detail": "New injury status: OUT (Concussion)"
+    },
+    {
+      "type": "injury",
+      "player_name": "Jaylen Warren",
+      "position": "",
+      "detail": "New injury status: Questionable (Illness)"
+    },
+    {
+      "type": "injury",
+      "player_name": "Parker Washington",
+      "position": "",
+      "detail": "Status changed: OUT -> Questionable"
+    },
+    {
+      "type": "injury",
+      "player_name": "Josh Jacobs",
+      "position": "",
+      "detail": "New injury status: Questionable (Knee)"
+    },
+    {
+      "type": "injury",
+      "player_name": "Rome Odunze",
+      "position": "",
+      "detail": "Status changed: OUT -> Questionable"
+    },
+    {
+      "type": "injury",
+      "player_name": "Mike Evans",
+      "position": "",
+      "detail": "Status changed: OUT -> Questionable"
+    }
+  ],
+  "disagreements": [
+    {
+      "type": "disagreement",
+      "player_name": "Dak Prescott",
+      "position": "QB",
+      "detail": "High expert disagreement: rank 6-20 (std 3.1) -- highest: Mike Harmon (#5), lowest: Nathan Jahnke (#21)"
+    }
+  ],
+  "news": [
+    {
+      "item_id": 626919,
+      "player_id": 23786,
+      "title": "Byron Young (knee/groin) logs full practice Tuesday ",
+      "link": "https://www.fantasypros.com/nfl/news/626919/byron-young-kneegroin-logs-full-practice-tuesday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Young is on track to be a full-go for Saturday's game against the Seahawks. ",
+      "created": "2026-12-16 04:28:07",
+      "first_seen_pulled_at": "2026-12-16T05:28:19.333329+00:00"
+    },
+    {
+      "item_id": 626918,
+      "player_id": 19222,
+      "title": "DeVonta Smith (glute) logs full practice Tuesday ",
+      "link": "https://www.fantasypros.com/nfl/news/626918/devonta-smith-glute-logs-full-practice-tuesday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Smith is on track to be a full-go for Saturday's game against the Seahawks. He remains a mid-end WR2 play coming off a game where he was held without a catch. ",
+      "created": "2026-12-16 04:27:24",
+      "first_seen_pulled_at": "2026-12-16T05:28:19.333329+00:00"
+    },
+    {
+      "item_id": 626917,
+      "player_id": 18575,
+      "title": "Marcus Epps (foot) logs full practice Tuesday ",
+      "link": "https://www.fantasypros.com/nfl/news/626917/marcus-epps-foot-logs-full-practice-tuesday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Epps is on track to be a full-go for Saturday's game against the Seahawks. ",
+      "created": "2026-12-16 04:26:06",
+      "first_seen_pulled_at": "2026-12-16T05:28:19.333329+00:00"
+    },
+    {
+      "item_id": 626916,
+      "player_id": 16540,
+      "title": "Jake Elliott (abdomen) logs full practice Tuesday ",
+      "link": "https://www.fantasypros.com/nfl/news/626916/jake-elliott-abdomen-logs-full-practice-tuesday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Elliott is on track to be a full-go for Saturday's game against the Seahawks. ",
+      "created": "2026-12-16 04:25:26",
+      "first_seen_pulled_at": "2026-12-16T05:28:19.333329+00:00"
+    },
+    {
+      "item_id": 626915,
+      "player_id": 20632,
+      "title": "Jeremiah Trotter Jr. (concussion) limited in practice Tuesday ",
+      "link": "https://www.fantasypros.com/nfl/news/626915/jeremiah-trotter-jr-concussion-limited-practice-tuesday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Trotter remains in concussion protocol. ",
+      "created": "2026-12-16 04:21:05",
+      "first_seen_pulled_at": "2026-12-16T05:28:19.333329+00:00"
+    }
+  ],
+  "narrative": "The injury report did most of the talking this week. Tee Higgins is the one clean \"no\" \u2014 OUT with a concussion \u2014 while Christian McCaffrey (back), Josh Jacobs (knee), and Jaylen Warren (illness) all landed on the questionable list and will have you refreshing your phone until kickoff. There's good news too: Parker Washington, Rome Odunze, and Mike Evans all climbed from OUT to questionable, so keep them on the radar instead of the bench-and-forget pile. Elsewhere, Dak Prescott has the experts in a full-on argument \u2014 rankings range from #5 (Mike Harmon) all the way down to #21 (Nathan Jahnke), with a 3.1 standard deviation to show for it. Translation: nobody knows, so trust your gut on Dak this week."
+}
