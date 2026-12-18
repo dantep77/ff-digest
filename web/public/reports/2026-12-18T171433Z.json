@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-18T171433Z",
+  "sent_at": "2026-12-18T17:14:33.230614+00:00",
+  "subject": "Your FF Digest",
+  "scoring": "PPR",
+  "resend_id": "01a28a25-f54f-7515-b9fc-520ec7d3ebbf",
+  "movers": [],
+  "injuries": [],
+  "disagreements": [
+    {
+      "type": "disagreement",
+      "player_name": "Dak Prescott",
+      "position": "QB",
+      "detail": "High expert disagreement: rank 6-20 (std 3.13) -- highest: Mike Harmon (#5), lowest: Nathan Jahnke (#21)"
+    }
+  ],
+  "news": [
+    {
+      "item_id": 627505,
+      "player_id": 25291,
+      "title": "Lukas Van Ness (toe/arm) expected to play Sunday ",
+      "link": "https://www.fantasypros.com/nfl/news/627505/lukas-van-ness-toearm-expected-to-play-sunday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Van Ness continues to battle through injury issues late in the season, but seems poised to suit up barring any setbacks for head coach Matt LaFleur against the Dolphins Sunday.",
+      "created": "2026-12-18 17:12:25",
+      "first_seen_pulled_at": "2026-12-18T17:14:28.594154+00:00"
+    },
+    {
+      "item_id": 627504,
+      "player_id": 25981,
+      "title": "Bucky Irving (ankle) ruled out Sunday ",
+      "link": "https://www.fantasypros.com/nfl/news/627504/bucky-irving-ankle-ruled-out-sunday.php",
+      "category": "Commentary, News, Injury",
+      "impact": "Irving has yet to set foot in the Tampa Bay facility after suffering the ankle injury in Week 14 against the Baltimore Ravens as well as dealing with off-field issues. Sean Tucker is in line for RB1 duties against the Saints Sunday.",
+      "created": "2026-12-18 17:08:13",
+      "first_seen_pulled_at": "2026-12-18T17:14:28.594154+00:00"
+    },
+    {
+      "item_id": 627503,
+      "player_id": 16393,
+      "title": "Christian McCaffrey leads 49ers in receiving Thursday night",
+      "link": "https://www.fantasypros.com/nfl/news/627503/christian-mccaffrey-leads-49ers-receiving-thursday-night.php",
+      "category": "Commentary, News, Results",
+      "impact": "McCaffrey led the 49ers in receptions and receiving yards Thursday night, coming up with his sixth touchdown reception and 17th score overall through 14 games. The versatile veteran is approaching 1,500 yards of total offense for the season and remains one of the elite fantasy assets on the board. ",
+      "created": "2026-12-18 16:57:13",
+      "first_seen_pulled_at": "2026-12-18T17:14:28.594154+00:00"
+    },
+    {
+      "item_id": 627502,
+      "player_id": 28401,
+      "title": "Kaelon Black finds the end zone in Week 15 win",
+      "link": "https://www.fantasypros.com/nfl/news/627502/kaelon-black-finds-end-zone-week-15-win.php",
+      "category": "Commentary, News, Results",
+      "impact": "Black found the end zone on the ground for the second straight game Thursday night, as his solid rookie campaign playing behind versatile veteran Christian McCaffrey keeps rolling along. Black has averaged 4.4 yards per carry on the season, approaching 500 yards with four scores through 14 games. ",
+      "created": "2026-12-18 16:52:36",
+      "first_seen_pulled_at": "2026-12-18T17:14:28.594154+00:00"
+    },
+    {
+      "item_id": 627501,
+      "player_id": 19797,
+      "title": "Brock Purdy throws three more touchdowns Thursday night",
+      "link": "https://www.fantasypros.com/nfl/news/627501/brock-purdy-throws-three-more-touchdowns-thursday-night.php",
+      "category": "Commentary, News",
+      "impact": "Purdy is now up to 32 TD passes on the season, as he's fired multiple scoring strikes in six straight games. His overall performance was a little tainted by a pick and a lost fumble Thursday night, but ultimately, it was another star-level effort to add to what's been an MVP-caliber campaign for Purdy. ",
+      "created": "2026-12-18 16:49:29",
+      "first_seen_pulled_at": "2026-12-18T17:14:28.594154+00:00"
+    }
+  ],
+  "narrative": "Quiet week on the movement front, but the experts are having a full-blown argument about Dak Prescott. He's landing anywhere from QB6 to QB20 depending on who you ask, with a standard deviation of 3.13 \u2014 that's a wide net for one quarterback. Mike Harmon is all the way in at #5, while Nathan Jahnke wants nothing to do with him at #21. There's no consensus to lean on here, so this one's on you: trust your read on the matchup and your roster needs. Everything else this week was business as usual."
+}
